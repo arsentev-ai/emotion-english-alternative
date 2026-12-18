@@ -1,0 +1,24 @@
+emotion-english-alternative
+Copyright 2026 Evgenii Arsentev
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It is a fine-tuned version of answerdotai/ModernBERT-base
+(https://huggingface.co/answerdotai/ModernBERT-base), licensed under the Apache License, Version 2.0.
+
+Training data:
+- GoEmotions (Demszky et al. 2020, https://huggingface.co/datasets/google-research-datasets/go_emotions),
+  licensed under the Apache License, Version 2.0. Labels mapped to Ekman's six emotions plus neutral.
+- XED English (https://github.com/Helsinki-NLP/XED), licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Source: Emily Öhman, Marc Pàmies, Kaisla Kajava and
+  Jörg Tiedemann. 2020. XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection.
+  In Proceedings of COLING 2020. Changes made: labels mapped to Ekman's six emotions plus neutral,
+  punctuation normalised, part of the lines re-spaced. The XED data itself is not redistributed here.
+- Synthetic English sentences written for this model (not redistributed).
+
+Evaluation data (used for scoring only, not redistributed): GoEmotions test split, tweet_eval emotion,
+MELD (GPL-3.0), DailyDialog (CC BY-NC-SA 4.0) and dair-ai/emotion (research and education only).
+
+The seven labels and the usage code follow j-hartmann/emotion-english-distilroberta-base so that this model
+can be used as a drop-in replacement. This is an independent model: no weights, outputs or data of that model
+were used, and it is not affiliated with or endorsed by its author.

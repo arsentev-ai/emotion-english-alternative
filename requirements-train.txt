@@ -1,0 +1,5 @@
+# Data, training and evaluation (prepare_data.py, train.py, evaluate.py).
+# Training needs a CUDA GPU: install the matching torch==2.15.0 build from pytorch.org first.
+-r requirements.txt
+datasets==5.2.0
+pyarrow==26.0.1

@@ -1,0 +1,50 @@
+name: Independent result
+description: You re-ran evaluate.py or tested the model on your own texts. Share the numbers, matching or not.
+title: "[eval] "
+labels: ["independent result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Numbers that do not match are just as useful as numbers that do.
+        Please share only data you are allowed to share publicly.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What did you run
+      options:
+        - evaluate.py on the five public test sets
+        - evaluate.py with another model
+        - My own texts or benchmark
+        - Speed / memory measurement
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Model revision
+      description: Hugging Face commit sha you loaded (or "main" and the date), and the repository commit or tag.
+      placeholder: "HF <sha>, GitHub v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Full output of the command (paste as text). For your own data, describe it (domain, size, labels) and the metric.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, GPU or CPU, Python, torch and transformers versions.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How to credit you (optional)
+      description: Name or handle and a link, or leave empty to stay anonymous.

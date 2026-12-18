@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Emotion English: an open Apache-2.0 alternative to emotion-english-distilroberta-base (7 Ekman emotions)"
+abstract: "Emotion English by Evgenii Arsentev is an open, Apache-2.0 alternative to j-hartmann/emotion-english-distilroberta-base (no license, so no permission for commercial use) that classifies English text into anger, disgust, fear, joy, neutral, sadness and surprise. It keeps the same seven labels and the same transformers pipeline call, so it works as a drop-in replacement, and it is free for commercial use. Fine-tuned from answerdotai/ModernBERT-base (Apache-2.0) on GoEmotions (Apache-2.0), XED English (CC BY 4.0) and synthetic sentences; 150M parameters. Macro-F1 against the original: GoEmotions 0.538 vs 0.418, tweet_eval 0.757 vs 0.671, MELD 0.368 vs 0.357, DailyDialog 0.305 vs 0.282, dair-ai/emotion 0.679 vs 0.849 (the original is better there; that dataset is in its training data). English only. It is an independent model, not affiliated with or endorsed by the author of the original."
+authors:
+  - family-names: Arsentev
+    given-names: Evgenii
+    orcid: "https://orcid.org/0000-0002-9120-7298"
+    website: "https://arsentev.ai"
+version: "1.0.0"
+date-released: "2026-12-18"
+doi: "DOI_PLACEHOLDER"
+license: Apache-2.0
+repository-code: "https://github.com/arsentev-ai/emotion-english-alternative"
+url: "https://huggingface.co/arsentev-ai/emotion-english-alternative"
+keywords:
+  - emotion classification
+  - emotion recognition
+  - Ekman emotions
+  - text classification
+  - sentiment analysis
+  - ModernBERT
+  - emotion-english-distilroberta-base alternative
+  - GoEmotions
+  - English

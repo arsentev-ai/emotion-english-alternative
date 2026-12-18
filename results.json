@@ -1,0 +1,41 @@
+{
+  "model": "arsentev-ai/emotion-english-alternative",
+  "version": "1.0.0",
+  "labels": ["anger", "disgust", "fear", "joy", "neutral", "sadness", "surprise"],
+  "protocol": {
+    "metric": "macro-F1 over the classes present in each test set (main metric); accuracy is also given for this model",
+    "label_mapping": "each test set is mapped to the 7 shared classes: love -> joy (dair-ai/emotion), optimism -> joy (tweet_eval); GoEmotions test uses the Ekman mapping published by the GoEmotions authors and keeps comments whose labels fall into one Ekman class (4,968 of 5,427)",
+    "restriction": "the prediction is the highest-scoring class among the classes that exist in the test set, the same rule for both models",
+    "max_length": 128,
+    "texts": "as published, only whitespace normalised; DailyDialog from the authors' link or its Internet Archive copy",
+    "script": "evaluate.py, same script and texts for both models",
+    "sets": {
+      "goemotions_test": {"name": "GoEmotions test", "n": 4968, "text": "Reddit comments", "classes": 7,
+        "note": "home set of this model: trained on GoEmotions train + validation, test held out"},
+      "tweeteval_emotion_test": {"name": "tweet_eval emotion test", "n": 1421, "text": "tweets", "classes": 3,
+        "note": "4 labels: anger, joy, optimism (counted as joy), sadness; not used to train this model"},
+      "meld_test": {"name": "MELD test", "n": 2610, "text": "TV-series dialogue lines", "classes": 7,
+        "note": "not used to train this model"},
+      "dailydialog_test": {"name": "DailyDialog test", "n": 7740, "text": "everyday dialogue lines, mostly neutral", "classes": 7,
+        "note": "not used to train this model"},
+      "dair_emotion_test": {"name": "dair-ai/emotion test", "n": 2000, "text": "short posts, mostly 'i feel ...'", "classes": 5,
+        "note": "home set of j-hartmann (dair-ai/emotion is in its training data); 6 labels, love counted as joy, no neutral or disgust; not used to train this model"}
+    }
+  },
+  "models": {
+    "arsentev-ai/emotion-english-alternative": {
+      "license": "Apache-2.0", "commercial_use": true, "parameters_millions": 150, "base_model": "answerdotai/ModernBERT-base",
+      "macro_f1": {"goemotions_test": 0.538, "tweeteval_emotion_test": 0.757, "meld_test": 0.368, "dailydialog_test": 0.305, "dair_emotion_test": 0.679},
+      "accuracy": {"goemotions_test": 0.644, "tweeteval_emotion_test": 0.759, "meld_test": 0.503, "dailydialog_test": 0.631, "dair_emotion_test": 0.736},
+      "macro_f1_mean_of_5": 0.529
+    },
+    "j-hartmann/emotion-english-distilroberta-base": {
+      "license": null, "license_note": "no license specified, so no permission for commercial use is granted", "commercial_use": false,
+      "parameters_millions": 82, "base_model": "distilroberta-base",
+      "macro_f1": {"goemotions_test": 0.418, "tweeteval_emotion_test": 0.671, "meld_test": 0.357, "dailydialog_test": 0.282, "dair_emotion_test": 0.849},
+      "macro_f1_mean_of_5": 0.515
+    }
+  },
+  "training_exam": {"held_out": "5% of the training pool (3,048 sentences)", "metric": "macro-F1 over 7 classes", "best_wave": 2, "macro_f1": 0.7367},
+  "weights_sha256": "b7738aadbc08021c9cb82f363068eaacf73603c6da21938f3ff4e0df3568f65a"
+}

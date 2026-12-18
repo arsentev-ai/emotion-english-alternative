@@ -1,0 +1,10 @@
+# Inference, exact versions used to run examples/quickstart.py for this release.
+# Install:  pip install -r requirements.txt
+# The model also works with transformers 4.48.0 and newer (tested: 4.48.0 and 5.27.1, identical scores).
+# For a CUDA GPU, install the matching torch==2.15.0 build from pytorch.org first.
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.7.0
+numpy==2.5.5
