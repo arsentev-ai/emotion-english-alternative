@@ -10,7 +10,7 @@
   <a href="https://huggingface.co/arsentev-ai/emotion-english-alternative"><img alt="Hugging Face model" src="https://img.shields.io/badge/%F0%9F%A4%97%20model-emotion--english--alternative-ffcc4d"></a>
   <a href="https://github.com/arsentev-ai/emotion-english-alternative"><img alt="GitHub code and evaluation" src="https://img.shields.io/badge/GitHub-code%20%26%20evaluation-24292f?logo=github"></a>
   <a href="CHANGELOG.md"><img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-59636e"></a>
-  <a href="https://doi.org/DOI_PLACEHOLDER"><img alt="DOI DOI_PLACEHOLDER" src="https://img.shields.io/badge/DOI-DOI_PLACEHOLDER_ENC-2a78d6"></a>
+  <a href="https://doi.org/10.5281/zenodo.25379591"><img alt="DOI 10.5281/zenodo.25379591" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25379591-2a78d6"></a>
   <img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-2a78d6">
   <img alt="Commercial use allowed" src="https://img.shields.io/badge/commercial%20use-allowed-1baf7a">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white">
@@ -223,7 +223,7 @@ Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The base model [answerd
   title   = {Emotion English: an open Apache-2.0 alternative to emotion-english-distilroberta-base (7 Ekman emotions)},
   year    = {2026},
   version = {1.0.0},
-  doi     = {DOI_PLACEHOLDER},
+  doi     = {10.5281/zenodo.25379591},
   url     = {https://huggingface.co/arsentev-ai/emotion-english-alternative}
 }
 ```

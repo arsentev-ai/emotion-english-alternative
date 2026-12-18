@@ -10,7 +10,7 @@ authors:
     website: "https://arsentev.ai"
 version: "1.0.0"
 date-released: "2026-12-18"
-doi: "DOI_PLACEHOLDER"
+doi: "10.5281/zenodo.25379591"
 license: Apache-2.0
 repository-code: "https://github.com/arsentev-ai/emotion-english-alternative"
 url: "https://huggingface.co/arsentev-ai/emotion-english-alternative"
